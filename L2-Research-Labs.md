@@ -51,7 +51,7 @@ It's located in the computer room in gamma; there's also a keycard underneath th
 
 Proceed to reactor; scrap the remainder of the level.
 
-### Items found L1
+### Items found L2
 
 * ISOTOPE-X22 (quest item)
 * Shotgun
