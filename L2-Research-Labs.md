@@ -1,6 +1,7 @@
 ## Prevent shodan for firin her laser L2:
 
 Current objective:
+* Restore power
 * shutdown the CPU cores in the current level in gamma quad
 * Get the code for the safety interlocks and enter it for reactor level (it's in the libary, code is 644; cyberspace)
 * Get ISOTOPE X-22 in Gamma quad, you'll need a science key (yellow).
