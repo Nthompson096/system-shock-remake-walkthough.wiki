@@ -1,4 +1,4 @@
-# Prevent shodan for firin her laser L2:
+# Prevent shodan from firin her laser L2:
 
 after entering the elevator you will be greeted by the group of zombies, hopefully you upgraded your pistol otherwise your gonna gave a bad time; proceed to greet the zombies with an American hello of patriotic freedom.
 
