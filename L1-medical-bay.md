@@ -54,7 +54,7 @@ mag capacity south of delta quadrant, also will find sparqbeams on the floor.
 
 ## L1 medical lab lift:
 
-This is used for the lift for easy access to maintenance tunnels
+This is used for the lift for easy access to maintenance tunnels, in order to access it you need to solve a circuit puzzle which is right next to that lift.
 
 ## L1 bridge:
 
