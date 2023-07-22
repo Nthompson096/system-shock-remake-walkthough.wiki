@@ -6,7 +6,7 @@ You will wake up in medical labs, this is the first level; to begin scrap everyt
 
 **This brings me to my next topic:**
 
-### CPU cores L1
+### CPU cores L1-6
 
 Note down the number of the CPU cores that you've destroyed the number is on a big red monitor; this is within levels 1-6 as the number will be generated.
 
