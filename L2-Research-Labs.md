@@ -2,8 +2,8 @@
 
 Current objective:
 * shutdown the CPU cores in the current level in gamma quad
-* Get the code for the safety interlocks in the reactor level (it's in the library, code is 644)
-* Get ISOTOPE X-22 in Gama quad, you'll need a science key (yellow).
+* Get the code for the safety interlocks and enter it for reactor level (it's in the libary, code is 644; cyberspace)
+* Get ISOTOPE X-22 in Gamma quad, you'll need a science key (yellow).
 * Optional but recommended, you can disable robo production, the key for the code is 811 but this may change, you can locate the USB key elsewhere.
 
 
@@ -22,7 +22,7 @@ Now go back to the room, ounce you came, head west then south outside of the roo
 * Climb the ladder
 * open the door and head south turn and climb down another ladder and head south
   
-  Now you should be in a room with a USB, pick it up; now you have the code for robotic productions.
+Now you should be in a room with a USB, pick it up; now you have the code for robotic productions.
 
 
 # Shotgun
@@ -47,6 +47,23 @@ To get the ISOTOPE-X22 you will need to head west then turn left (SW) to use a s
 
 # CPU's
 
-It's located in the computer room in gamma; there's also a key card underneath them inside a body; it's inside a hole at the right/left of you and oh yeah SHODAN will ambush right behind you again; hope they like mines.
+It's located in the computer room in gamma; there's also a keycard underneath them inside a body; it's inside a hole at the right/left of you and oh yeah SHODAN will ambush right behind you again; hope they like mines. Note down the number on the destroyed CPU's.
 
 Proceed to reactor; scrap the remainder of the level.
+
+### Items found L1
+
+* ISOTOPE-X22 (quest item)
+* Shotgun
+* Shielding V1
+* Weapon upgrade (beam)
+
+### Enemies:
+
+maintenance bot:
+
+Usually takes one shot of pulse, two shots of changed beam.
+
+Cyborg (melee):
+
+A melee enemy type, good shot at the dome usually does the trick.
