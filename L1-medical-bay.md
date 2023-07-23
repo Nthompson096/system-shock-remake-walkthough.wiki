@@ -78,6 +78,10 @@ Use the mag-pulse or sparqbeam (overchage) if you haven't found the mag-pulse li
 
 sparqbeam or mag-pulse, these little buggers can be easily dispatched with a mag-pulse though.
 
+# Assassin
+
+Usually is equipped with A MKIII assault rifle (damaged).
+
 # End
 
 By the end of my vaporizing I had at least 500 scrap which was in a total of 50 tokens (may change if you find tokens on the floor that you picked up).
