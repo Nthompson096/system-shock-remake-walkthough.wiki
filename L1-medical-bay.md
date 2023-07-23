@@ -47,7 +47,7 @@ mag capacity south of delta quadrant, also will find sparqbeams on the floor.
 * Monkey wrench (maintenance tunnels SE L1)
 * Audio log code, weapon upgrade pistol (Delta Quad L1 N)
 * System Analyzer (L1 Central hub NE, lift)
-* Sensaround Monitor V1 (L1, Alpha Quad; W behind an unlocked door)
+* Sensaround Monitor V1 (L1, Alpha Quad; W behind an unlocked door by a lift leading to the CPU room)
 * Magazine upgrade for pistol (keycoded door, gamma quad South)
 * JW mag pulse rifle (behind cyberspace terminal door in delta L1)
 * medical access card (cyberspace terminal delta quad L1)
