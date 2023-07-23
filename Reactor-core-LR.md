@@ -8,3 +8,7 @@ Protip: best way to deal with these enemies is to use the shotgun; it rocks.
 *Reactor Core*
 
 This is used at the end of the game; you have to note down all CPU numbers and enter it in a keypad behind a force field, that has to be unlocked later.
+
+# End
+
+At the end of research you should get a comm from a human; asking you to enter flight deck, this is located in maintenance. 
