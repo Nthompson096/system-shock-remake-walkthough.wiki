@@ -11,4 +11,4 @@ This is used at the end of the game; you have to note down all CPU numbers and e
 
 # End
 
-At the end of research you should get a comm from a human; asking you to enter flight deck, this is located in maintenance. 
+At the end of research you should get a comm from a human; asking you to enter flight deck, this is located in maintenance L3. 
