@@ -71,4 +71,4 @@ A melee enemy type, good shot at the dome usually does the trick.
 
 #End
 
-Head down the elevator, security should be down to at least 2%; get down to the reactor core.
+Head down the elevator, security should be down to at least 2%; get down to the [reactor core](https://github.com/Nthompson096/system-shock-remake-walkthough/wiki/Reactor-core-LR).
