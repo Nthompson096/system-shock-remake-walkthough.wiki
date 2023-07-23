@@ -68,3 +68,7 @@ Usually takes one shot of pulse, two shots of changed beam.
 Cyborg (melee):
 
 A melee enemy type, good shot at the dome usually does the trick.
+
+#End
+
+Head down the elevator, security should be down to at least 2%; get down to the reactor core.
